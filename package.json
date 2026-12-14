@@ -1,0 +1,24 @@
+{
+  "name": "nano-circuit",
+  "version": "1.0.0",
+  "description": "Zero-dependency circuit breaker, timeout, and resilience reverse proxy for Node.js",
+  "main": "src/circuit.js",
+  "bin": {
+    "nano-circuit": "bin/cli.js"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.js"
+  },
+  "keywords": [
+    "circuit-breaker",
+    "resilience",
+    "fault-tolerance",
+    "proxy",
+    "timeout",
+    "zero-dependency"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
